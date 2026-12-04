@@ -70,7 +70,6 @@ function buildJsonLd() {
     areaServed: confirmedAreas.map((area) => `${area}, ${site.address.city}`).join("; "),
     url: siteUrl,
   };
-  if (!isPending(site.hours)) data.openingHours = site.hours;
   return data;
 }
 

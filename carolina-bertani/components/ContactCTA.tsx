@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
-import { contact, ctas, site } from "@/content/site";
+import { contact, site } from "@/content/site";
 import { mailtoHref, mapsHref, telHref, whatsappHref } from "@/lib/links";
 import { ContactForm } from "./ContactForm";
 import { Container } from "./ui/Container";
@@ -26,7 +26,7 @@ const items: ContactItem[] = [
   {
     icon: <WhatsAppIcon className="size-5 text-whatsapp" />,
     label: "WhatsApp",
-    value: whatsappHref ? ctas.whatsapp : site.whatsappDisplay,
+    value: site.whatsappDisplay,
     href: whatsappHref ?? undefined,
     external: true,
   },
@@ -47,6 +47,12 @@ const items: ContactItem[] = [
     icon: <Clock aria-hidden="true" size={20} strokeWidth={1.75} className={iconClass} />,
     label: "Horario",
     value: site.hours,
+  },
+  {
+    icon: <Phone aria-hidden="true" size={20} strokeWidth={1.75} className={iconClass} />,
+    label: "Urgencias fuera de horario",
+    value: site.urgencyPhoneDisplay,
+    href: site.urgencyPhoneHref,
   },
 ];
 

@@ -30,7 +30,6 @@ export const site = {
     "Administración de consorcios de propiedad horizontal en Flores, CABA.",
   years: "+15",
   buildings: "+40",
-  units: "[COMPLETAR: cantidad de unidades]",
   rpa: "10795",
   phoneDisplay: "11 6749-6413",
   phoneHref: "tel:+5491167496413",
@@ -38,20 +37,23 @@ export const site = {
   phone2Display: "11 5370-9625",
   phone2Href: "tel:+541153709625",
   phone2International: "+54 11 5370-9625",
-  whatsappDisplay: "[COMPLETAR: confirmar si es el mismo 11 6749-6413]",
+  /** WhatsApp en formato internacional sin "+" (se puede pisar con NEXT_PUBLIC_WHATSAPP_NUMBER). */
+  whatsappNumber: "5491167496413",
+  whatsappDisplay: "11 6749-6413",
+  urgencyPhoneDisplay: "11 2381-4439",
+  urgencyPhoneHref: "tel:+5491123814439",
   email: "adm.consorcioscb@gmail.com",
   address: {
     street: "Av. Rivadavia 6242, 3° F",
     neighborhood: "Flores",
     city: "Ciudad Autónoma de Buenos Aires",
     cityShort: "CABA",
-    postalCode: "[COMPLETAR: código postal]",
+    postalCode: "1406",
     country: "AR",
   },
-  hours: "[COMPLETAR: horario de atención]",
-  areas: ["Flores", "[COMPLETAR: barrios de cobertura]"],
-  consortiumTypes:
-    "Administra todo tipo de consorcios. Detalle: [COMPLETAR: vivienda, PH, oficinas, comerciales, etc.]",
+  hours: "Atención al público de 9 a 12 h · Administración de 9 a 16 h",
+  hoursLines: ["Atención al público: de 9 a 12 h", "Administración: de 9 a 16 h"],
+  areas: ["Flores", "Caballito", "Belgrano"],
 } as const;
 
 export type NavItem = { label: string; href: `#${string}` };
@@ -99,7 +101,7 @@ export const hero = {
 export const stats: readonly { value: string; label: string }[] = [
   { value: site.years, label: "años administrando consorcios" },
   { value: site.buildings, label: "consorcios administrados" },
-  { value: "[COMPLETAR: unidades]", label: "unidades funcionales" },
+  { value: site.rpa, label: "matrícula RPA" },
   { value: site.address.neighborhood, label: "oficina propia en Av. Rivadavia" },
 ];
 
@@ -203,7 +205,7 @@ export const about = {
   eyebrow: "Quiénes somos",
   title: "Una administración con nombre y apellido.",
   paragraph:
-    "Detrás de cada consorcio está la Lic. Carolina Bertani, que hace más de 15 años administra edificios en Flores con un trato cercano y cuentas transparentes. [COMPLETAR: 2 o 3 líneas de presentación personal de Carolina]",
+    "Detrás de cada consorcio está la Lic. Carolina Bertani, que hace más de 15 años administra edificios en Flores con un trato cercano y cuentas transparentes. Licenciada y con matrícula RPA 10795, acompaña personalmente a cada consejo de administración: conoce cada edificio, responde cada consulta y rinde cuentas con claridad.",
   values: [
     "Transparencia en cada peso",
     "Respuesta y seguimiento",
@@ -258,16 +260,17 @@ export const faq = {
     },
     {
       question: "¿Cómo se pagan las expensas?",
-      answer: "[COMPLETAR: medios de pago reales]",
+      answer:
+        "Cada propietario recibe su liquidación de expensas a través de AdminProp y las paga por transferencia bancaria.",
     },
     {
       question: "¿Qué pasa si hay una urgencia fuera de horario?",
-      answer: "[COMPLETAR: cómo se atienden las urgencias]",
+      answer: "Fuera del horario de oficina contamos con un teléfono para urgencias: 11 2381-4439.",
     },
     {
       question: "¿En qué zonas trabajan?",
       answer:
-        "Nuestra oficina está en Flores y administramos consorcios en [COMPLETAR: barrios de cobertura].",
+        "Nuestra oficina está en Flores y administramos consorcios en Flores, Caballito, Belgrano y otros barrios de la Ciudad de Buenos Aires.",
     },
   ],
 } as const;

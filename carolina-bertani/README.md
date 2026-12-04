@@ -23,8 +23,7 @@ npm run build && npm start
 - **`content/site.ts`**: todos los datos y textos del negocio (nombre, teléfono, dirección, servicios,
   pasos, FAQ, testimonios). Ningún componente tiene datos escritos a mano.
 - **`.env.local`** (ver `.env.example`):
-  - `NEXT_PUBLIC_WHATSAPP_NUMBER`: si queda vacío, no se muestra el botón flotante ni el ícono del header,
-    y el botón secundario del hero pasa a ser "Llamanos al 11 6749-6413".
+  - `NEXT_PUBLIC_WHATSAPP_NUMBER`: opcional. Por defecto se usa el de `content/site.ts` (11 6749-6413).
   - `NEXT_PUBLIC_WHATSAPP_MESSAGE`: mensaje inicial del chat.
   - `NEXT_PUBLIC_PORTAL_URL`: link "Portal de propietarios" (oculto si está vacío).
   - `NEXT_PUBLIC_SITE_URL`: dominio final, para metadata, sitemap y JSON-LD.

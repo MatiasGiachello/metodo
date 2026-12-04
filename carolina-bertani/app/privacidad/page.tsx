@@ -21,7 +21,16 @@ export default function PrivacyPage() {
           edificio y mensaje) se usan únicamente para responder tu pedido de propuesta. No los compartimos
           con terceros.
         </p>
-        <p>[COMPLETAR: texto completo de la política de privacidad, revisado por un profesional]</p>
+        <p>
+          Los datos se guardan solo durante el tiempo necesario para responder tu consulta y, si contratás
+          la administración, para la gestión del consorcio. Tratamos tus datos según la Ley 25.326 de
+          Protección de Datos Personales.
+        </p>
+        <p>
+          La Agencia de Acceso a la Información Pública, en su carácter de órgano de control de la Ley 25.326,
+          tiene la atribución de atender las denuncias y reclamos que se presenten por incumplimiento de las
+          normas sobre protección de datos personales.
+        </p>
         <p>
           Para consultar, modificar o eliminar tus datos, escribinos a{" "}
           <a href={`mailto:${site.email}`} className="font-semibold text-rose-600 underline underline-offset-4">

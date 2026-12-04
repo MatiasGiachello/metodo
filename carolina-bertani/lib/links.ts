@@ -1,12 +1,12 @@
 import { site } from "@/content/site";
 
 /** Número de WhatsApp en formato internacional, sin "+" ni espacios. */
-const whatsappNumber = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(/\D/g, "");
+const whatsappNumber = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || site.whatsappNumber).replace(/\D/g, "");
 const whatsappMessage =
   process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE ??
   "Hola Carolina, quiero pedir una propuesta para mi edificio.";
 
-/** Link a WhatsApp, o null si NEXT_PUBLIC_WHATSAPP_NUMBER no está definida. */
+/** Link a WhatsApp (número de site.ts, o NEXT_PUBLIC_WHATSAPP_NUMBER si está definida). */
 export const whatsappHref: string | null = whatsappNumber
   ? `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
   : null;
