@@ -10,8 +10,8 @@ import { WhatsAppIcon } from "./WhatsAppIcon";
  */
 export function PrimaryCtas({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex flex-col gap-3 sm:flex-row sm:flex-wrap xl:flex-nowrap ${className}`}>
-      <Button href="#contacto" arrow className="w-full sm:w-auto">
+    <div className={`flex flex-col gap-3 sm:flex-row sm:flex-wrap ${className}`}>
+      <Button href="#contacto" arrow className="w-full sm:w-auto sm:whitespace-nowrap">
         {ctas.primary}
       </Button>
       {whatsappHref ? (
@@ -19,7 +19,7 @@ export function PrimaryCtas({ className = "" }: { className?: string }) {
           href={whatsappHref}
           external
           variant="secondary"
-          className="w-full sm:w-auto"
+          className="w-full sm:w-auto sm:whitespace-nowrap"
           icon={<WhatsAppIcon className="size-5 text-whatsapp" />}
         >
           {ctas.whatsapp}
@@ -28,7 +28,7 @@ export function PrimaryCtas({ className = "" }: { className?: string }) {
         <Button
           href={telHref}
           variant="secondary"
-          className="w-full sm:w-auto"
+          className="w-full sm:w-auto sm:whitespace-nowrap"
           icon={<Phone aria-hidden="true" size={18} strokeWidth={1.75} className="text-rose-600" />}
         >
           {ctas.phoneFallback}

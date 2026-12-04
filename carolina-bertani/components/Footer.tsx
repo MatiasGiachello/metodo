@@ -42,13 +42,23 @@ export function Footer() {
               </a>
             </li>
             <li>
+              <a href={site.phone2Href} className={linkClass}>
+                Tel. {site.phone2Display}
+              </a>
+            </li>
+            <li>
               {whatsappHref ? (
                 <a href={whatsappHref} target="_blank" rel="noopener" className={linkClass}>
-                  WhatsApp
+                  WhatsApp {site.whatsappDisplay}
                 </a>
               ) : (
                 <span className="inline-flex min-h-11 items-center">WhatsApp: {site.whatsappDisplay}</span>
               )}
+            </li>
+            <li>
+              <a href={site.urgencyPhoneHref} className={linkClass}>
+                Urgencias: {site.urgencyPhoneDisplay}
+              </a>
             </li>
             <li>
               <a href={mailtoHref} className={`${linkClass} break-all`}>
@@ -64,7 +74,9 @@ export function Footer() {
             <span>
               {site.address.neighborhood}, {site.address.cityShort}
             </span>
-            <span>{site.hours}</span>
+            {site.hoursLines.map((line) => (
+              <span key={line}>{line}</span>
+            ))}
           </address>
           <a href={mapsHref} target="_blank" rel="noopener" className={`${linkClass} underline`}>
             {footer.mapsLabel}

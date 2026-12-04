@@ -1,5 +1,5 @@
 import { Check, ShieldCheck } from "lucide-react";
-import { about } from "@/content/site";
+import { images, about } from "@/content/site";
 import { ArchImage } from "./ui/ArchImage";
 import { Section } from "./ui/Section";
 import { SectionHeading } from "./ui/SectionHeading";
@@ -9,9 +9,8 @@ export function About() {
     <Section id="nosotros" labelledBy="nosotros-titulo" tone="sand">
       <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-6">
         <div className="lg:col-span-5">
-          {/* TODO: reemplazar por foto propia autorizada */}
           <ArchImage
-            src="/images/sobre-carolina-placeholder.svg"
+            src={images.about}
             alt={about.imageAlt}
             sizes="(min-width: 1024px) 440px, (min-width: 768px) 70vw, 90vw"
             className="mx-auto w-[calc(100%-1rem)] translate-x-2 md:w-[70%] lg:w-full lg:translate-x-0"
