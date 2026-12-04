@@ -18,6 +18,12 @@ const items: ContactItem[] = [
     href: telHref,
   },
   {
+    icon: <Phone aria-hidden="true" size={20} strokeWidth={1.75} className={iconClass} />,
+    label: "Otro teléfono",
+    value: site.phone2Display,
+    href: site.phone2Href,
+  },
+  {
     icon: <WhatsAppIcon className="size-5 text-whatsapp" />,
     label: "WhatsApp",
     value: whatsappHref ? ctas.whatsapp : site.whatsappDisplay,

@@ -24,18 +24,22 @@ export function isPending(value: string): boolean {
 export const site = {
   name: "Administración Carolina Bertani",
   shortName: "Carolina Bertani",
+  professionalTitle: "Lic. Carolina Bertani",
   tagline: "Administración de consorcios en Flores, CABA",
   description:
     "Administración de consorcios de propiedad horizontal en Flores, CABA.",
   years: "+15",
   buildings: "+40",
   units: "[COMPLETAR: cantidad de unidades]",
-  rpa: "[COMPLETAR: matrícula RPA]",
+  rpa: "10795",
   phoneDisplay: "11 6749-6413",
   phoneHref: "tel:+5491167496413",
   phoneInternational: "+54 9 11 6749-6413",
+  phone2Display: "11 5370-9625",
+  phone2Href: "tel:+541153709625",
+  phone2International: "+54 11 5370-9625",
   whatsappDisplay: "[COMPLETAR: confirmar si es el mismo 11 6749-6413]",
-  email: "adm_consorcios@gmail.com",
+  email: "adm.consorcioscb@gmail.com",
   address: {
     street: "Av. Rivadavia 6242, 3° F",
     neighborhood: "Flores",
@@ -68,6 +72,13 @@ export const ctas = {
   portal: "Portal de propietarios",
 } as const;
 
+/** Fotos de stock libres de uso (licencia Unsplash). Reemplazables por fotos propias. */
+export const images = {
+  hero: "/images/hero-edificio.jpg",
+  about: "/images/nosotros-entrada.jpg",
+  howItWorks: "/images/como-trabajamos-mesa.jpg",
+} as const;
+
 export const hero = {
   eyebrow: "Administración de consorcios en Flores, CABA",
   titleBefore: "Tu edificio, ",
@@ -82,7 +93,7 @@ export const hero = {
   ],
   floatingCard: { value: `${site.buildings} consorcios`, label: "confían en nosotros" },
   imageAlt:
-    "Espacio reservado para la foto de la fachada o el hall de un edificio administrado por Carolina Bertani",
+    "Edificio de departamentos con balcones iluminado por el sol de la tarde",
 } as const;
 
 export const stats: readonly { value: string; label: string }[] = [
@@ -163,7 +174,7 @@ export const howItWorks = {
   eyebrow: "Cómo es el cambio",
   title: "Pasar a una nueva administración, paso a paso.",
   imageAlt:
-    "Espacio reservado para la foto de Carolina en una reunión de consejo revisando papeles",
+    "Mesa de reunión luminosa con sillas, junto a un ventanal",
   steps: [
     {
       title: "Nos contactás",
@@ -192,7 +203,7 @@ export const about = {
   eyebrow: "Quiénes somos",
   title: "Una administración con nombre y apellido.",
   paragraph:
-    "Detrás de cada consorcio está Carolina Bertani, que hace más de 15 años administra edificios en Flores con un trato cercano y cuentas transparentes. [COMPLETAR: 2 o 3 líneas de presentación personal de Carolina]",
+    "Detrás de cada consorcio está la Lic. Carolina Bertani, que hace más de 15 años administra edificios en Flores con un trato cercano y cuentas transparentes. [COMPLETAR: 2 o 3 líneas de presentación personal de Carolina]",
   values: [
     "Transparencia en cada peso",
     "Respuesta y seguimiento",
@@ -200,7 +211,7 @@ export const about = {
   ],
   badge: `Matrícula RPA ${site.rpa}`,
   imageAlt:
-    "Espacio reservado para el retrato de Carolina Bertani en su oficina de Flores",
+    "Entrada de un edificio con escalera, macetas y flores rosas en el balcón",
 } as const;
 
 export const testimonials = {

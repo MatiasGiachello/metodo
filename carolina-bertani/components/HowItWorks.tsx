@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { howItWorks } from "@/content/site";
+import { images, howItWorks } from "@/content/site";
 import { Reveal } from "./ui/Reveal";
 import { Section } from "./ui/Section";
 import { SectionHeading } from "./ui/SectionHeading";
@@ -10,10 +10,9 @@ export function HowItWorks() {
       <SectionHeading id="como-trabajamos-titulo" eyebrow={howItWorks.eyebrow} title={howItWorks.title} />
       <div className="mt-12 grid grid-cols-1 gap-12 lg:mt-16 lg:grid-cols-12 lg:gap-6">
         <div className="lg:col-span-5">
-          {/* TODO: reemplazar por foto propia autorizada */}
           <div className="relative aspect-3/2 overflow-hidden rounded-card bg-cream-200 lg:sticky lg:top-28">
             <Image
-              src="/images/como-trabajamos-placeholder.svg"
+              src={images.howItWorks}
               alt={howItWorks.imageAlt}
               fill
               sizes="(min-width: 1024px) 460px, 100vw"

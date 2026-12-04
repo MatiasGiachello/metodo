@@ -54,7 +54,7 @@ export function MobileMenu() {
     };
 
     // Si se agranda la ventana a desktop, el menú se cierra.
-    const desktop = window.matchMedia("(min-width: 64rem)");
+    const desktop = window.matchMedia("(min-width: 80rem)");
     const onResize = () => desktop.matches && setOpen(false);
 
     document.addEventListener("keydown", onKeyDown);

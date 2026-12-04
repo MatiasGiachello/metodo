@@ -55,7 +55,7 @@ export function Header() {
           <Wordmark />
         </Link>
 
-        <nav aria-label="Principal" className="hidden lg:block">
+        <nav aria-label="Principal" className="hidden xl:block">
           <ul className="flex items-center gap-8">
             {nav.map((item) => {
               const isActive = active === item.href;
@@ -64,7 +64,7 @@ export function Header() {
                   <a
                     href={`/${item.href}`}
                     aria-current={isActive ? "location" : undefined}
-                    className={`inline-flex min-h-11 items-center border-b-2 text-[0.9375rem] font-medium leading-none transition-colors duration-200 ease-out hover:border-blush-300 ${
+                    className={`inline-flex min-h-11 items-center whitespace-nowrap border-b-2 text-[0.9375rem] font-medium leading-none transition-colors duration-200 ease-out hover:border-blush-300 ${
                       isActive ? "border-blush-300 text-cocoa-900" : "border-transparent text-cocoa-900"
                     }`}
                   >
@@ -76,7 +76,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="hidden items-center gap-6 lg:flex">
+        <div className="hidden items-center gap-6 xl:flex">
           {portalUrl ? (
             <Button href={portalUrl} variant="text" size="sm" external>
               {ctas.portal}
@@ -87,7 +87,7 @@ export function Header() {
           </Button>
         </div>
 
-        <div className="flex items-center gap-1 lg:hidden">
+        <div className="flex items-center gap-1 xl:hidden">
           {whatsappHref ? (
             <a
               href={whatsappHref}

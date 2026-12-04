@@ -1,5 +1,5 @@
 import { Building2, MapPin } from "lucide-react";
-import { hero } from "@/content/site";
+import { images, hero } from "@/content/site";
 import { ArchImage } from "./ui/ArchImage";
 import { Container } from "./ui/Container";
 import { IconBadge } from "./ui/IconBadge";
@@ -14,7 +14,7 @@ export function Hero() {
     >
       <Container>
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-6">
-          <div className="flex flex-col items-start gap-6 lg:col-span-7 lg:gap-7 lg:pr-4">
+          <div className="flex flex-col items-start gap-6 lg:col-span-7 lg:gap-7">
             <p className="inline-flex items-center gap-2 rounded-full bg-blush-100 px-4 py-2 text-[0.8125rem] font-semibold sm:text-sm leading-tight text-rose-600">
               <MapPin aria-hidden="true" size={16} strokeWidth={1.75} className="shrink-0" />
               {hero.eyebrow}
@@ -55,9 +55,8 @@ export function Hero() {
           </div>
 
           <div className="lg:col-span-5">
-            {/* TODO: reemplazar por foto propia autorizada */}
             <ArchImage
-              src="/images/hero-placeholder.svg"
+              src={images.hero}
               alt={hero.imageAlt}
               sizes="(min-width: 1024px) 440px, (min-width: 768px) 70vw, 90vw"
               priority

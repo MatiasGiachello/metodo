@@ -42,6 +42,11 @@ export function Footer() {
               </a>
             </li>
             <li>
+              <a href={site.phone2Href} className={linkClass}>
+                Tel. {site.phone2Display}
+              </a>
+            </li>
+            <li>
               {whatsappHref ? (
                 <a href={whatsappHref} target="_blank" rel="noopener" className={linkClass}>
                   WhatsApp
